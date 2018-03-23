@@ -46,3 +46,5 @@ movable-cli: 0.11.2
 node: 8.9.4
 os: darwin x64
 ```
+
+You can run `movable --help` to see a list of all possible commands and arguments.
