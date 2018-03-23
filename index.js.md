@@ -1,4 +1,4 @@
-# Path: `app/js/index.js`
+## Path: `app/js/index.js`
 
 The `app/js/index.js` file contains the business logic for your app, and appears to the user in the JavaScript pane.
 
@@ -89,3 +89,25 @@ this.tags[0]
 // => { element: [native DOM element], id:"4862283035564132", type:"text", text:"[weather-temp]", label:"", locked: false, imageUrl: "", 
 toolName: "temperature", dataType: "dynamic", autoresize: false, classNames: "", childLayout: "absolute", previewText: "75° F", sourceIndex: 0, fallbackText: "", toolProperties: { includeSymbol: true }, minimumFontSize: 0, advancedOptions {}, top: 150, left: 0, color:"#000000", width: 251, borderRadius: 0, borderColor:"#000000", borderStyle: "none", borderWidth: 0, boxSizing: "border-box", height: 40, marginTop: 0, marginLeft: 0, marginBottom: 0 }
 ```
+
+Studio apps can have nested tags, and `this.tags` only includes the top-level tags. To get a flat list of all Tags in the app, use `this.allTags`.
+
+### `this.waitForImageAssets()`
+
+Calls `CD.waitForAsset()` on all images on the page, including those specified as `background`s as well as `<img src="...">` images. While the rendering engine will wait for images present in the page on `domready`, any images you add afterwards need to be explicitly waited on, and this function will do that.
+
+### `this.replaceTokens(tags, data)`
+
+Movable Ink uses the `[token]` convention to denote placeholder tokens. This function takes an array of tags (for example, `this.tags`), finds the tokens inside them, and replaces each token with the value from the `data` object.
+
+### `this.error(msg)`
+
+The rendering platform will log an error and return the user's specified fallback image.
+
+### `this.param(key, opts={})`
+
+Helper method for getting query params off of the page URL. The `key` is the key of the query param, and `opts` can include one of a few things:
+
+* `this.param('foo', { defaultValue: 'bar' })` will look for the query param `foo` and return it if present, if not, it will return `'bar'`.
+* `this.param('foo', { defaultValue: () => 3 + 3 + '' })` will look return the query param `foo` if present, and otherwise run the `defaultValue` function and return `6`.
+* `this.param('foo', { required: true })` will return the query param `foo` if present, and otherwise throw an error and display the fallback image.
