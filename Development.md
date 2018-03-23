@@ -46,3 +46,5 @@ When you click Save on the Settings page, the settings you've changed will be pe
 Build new app UIs as easily as composing elements in Photoshop. Assign them class names if you want to drop down to CSS or JavaScript to modify them.
 
 Anything you build in the cold state will get saved in `app/index.html`.
+
+**Next: [Deploying](Deploying)**
