@@ -29,7 +29,8 @@ installing app
   create yarn.lock
 Yarn: Installed dependencies
 Successfully initialized git.
-Movable app successfully created. To start the dev environment, run `movable serve` from the app's directory. For more details, use `movable help`.
+Movable app successfully created. To start the dev environment, run 
+`movable serve` from the app's directory. For more details, use `movable help`.
 ```
 
 You should see that the MDK has created a `~/projects/my-current-weather`. You can change to that directory with
