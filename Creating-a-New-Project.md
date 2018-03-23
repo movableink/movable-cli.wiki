@@ -48,3 +48,5 @@ The MDK has create a project skeleton--a fully working app with some reasonable 
 * `tests/tests.js` - You can write acceptance tests for common use cases of your app, to give you confidence that the app is working correctly.
 * `package.json` - Contains any javascript npm dependencies your app may have.
 * `node_modules/` - Directory containing all of your npm dependencies, it is listed in `.gitignore` so is intentionally _not_ checked into your repository.
+
+**Next: [Development](Development)**
