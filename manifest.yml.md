@@ -10,6 +10,7 @@ This is the name displayed in the Movable Ink App Gallery.
 # example
 name: Current Weather
 ```
+![App Gallery Card](https://cloud.githubusercontent.com/assets/7245931/22989729/f4f83504-f384-11e6-926f-223afc3b12d3.png)
 
 ## `authors` [required]
 
