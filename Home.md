@@ -127,7 +127,7 @@ The MDK has create a project skeleton--a fully working app with some reasonable 
 
 * [`manifest.yml`](manifest.yml) - This file contains all of the app's specification and configuration settings.
 * [`app/index.html`](index.html) - This HTML file becomes the code inside the HTML panel in the platform, and is used to render the content.
-* `app/js/index.js` - Becomes the code inside the JavaScript panel in the platform, and contains your business logic.
+* [`app/js/index.js`[(index.js) - Becomes the code inside the JavaScript panel in the platform, and contains your business logic.
 * `app/styles/style.css` - Becomes the content inside the CSS panel in the platform, and can override the visual styling of your app.
 * `tests/tests.js` - You can write acceptance tests for common use cases of your app, to give you confidence that the app is working correctly.
 * `package.json` - Contains any javascript npm dependencies your app may have.
