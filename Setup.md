@@ -48,3 +48,5 @@ os: darwin x64
 ```
 
 You can run `movable --help` to see a list of all possible commands and arguments.
+
+**Next: [Creating a new project](Creating-a-New-Project)**
