@@ -4,7 +4,7 @@ You can place your projects anywhere you want; in this guide we will assume that
 
 ```
 $ mkdir ~/projects
-$ cd ~/projects`
+$ cd ~/projects
 ```
 
 From within your `projects` directory, you can use the `movable` command to create a new project:
