@@ -29,6 +29,6 @@ This is a high-level overview of how you use the MDK to create content for email
 ## Docs
 
 * [Setup](Setup): installing and getting ready to use the MDK
-* [Creating a new project](Creating a New Project): creating a project from the default blueprint
+* [Creating a new project](Creating-a-New-Project): creating a project from the default blueprint
 * [Development](Development): general app development guide
 * [Deploying](Deploying): pushing your app to end users
