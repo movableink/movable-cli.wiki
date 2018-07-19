@@ -31,3 +31,4 @@ This is a high-level overview of how you use the MDK to create content for email
 * **[Development](Development)**: general app development guide
 * **[Deploying](Deploying)**: pushing your app to end users
 * **[Glossary](Glossary)**: pushing your app to end users
+* **[Demo Video](https://youtu.be/mooDZ_frGeo)**: building an example app using the MDK
