@@ -21,4 +21,6 @@ To deploy your app, first ensure that you don't have any uncommitted changes by 
 $ movable deploy production
 ```
 
+Note: Currently, the first time a new app is pushed, it must be enabled by MI Production Support. Subsequent pushes are automatically enabled. This will be streamlined in the future.
+
 This will push your current branch to the production platform app. Any time a user selects your app from the App Gallery, they will be using your updated code. Existing apps that users have created will not be affected.
