@@ -1,6 +1,6 @@
 The `manifest.yml` file lives in the root of your project repository and contains configuration for your app. When you deploy your app, we validate and read the manifest. It needs to be in YAML format, and must contain the required keys. (and cannot include additional keys) Comments are allowed in the manifest, and start with `#`.
 
-The manifest is specified using JSON Schema, and the latest schema can be found at https://app.movableink/schemas/manifest.v1.json.
+The manifest is specified using JSON Schema, and the latest schema can be found at https://app.movableink.com/schemas/manifest.v1.json
 
 ## `name` [required]
 
